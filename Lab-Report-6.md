@@ -71,7 +71,7 @@ Image 1: Built Circuit Corresponding with Figure 1
 
 Image 2: Built Circuit Corresponding with Figure 2
 
-**code 1** - Code for the ultrasonic sensor to display a distance. Code comes from the provided link in __Part 1__.
+## **code 1** - Code for the ultrasonic sensor to display a distance. Code comes from the provided link in __Part 1__.
 ````cpp
 const int trigPin = 11; // Pin that the trig is connected to
 const int echoPin = 12; // Pin that the echo is connected to
@@ -96,7 +96,7 @@ void loop() { //print out distance from ultrasonic sensor
 }
 ````
 
-**code 2** - Code to control the motor speed. Modified from the provided link in __Part 2__ to test the motors' wiring.
+## **code 2** - Code to control the motor speed. Modified from the provided link in __Part 2__ to test the motors' wiring.
 
 ````cpp
 
@@ -235,7 +235,7 @@ void leftMotor(int motorSpeed) //function for driving the left motor
 }
 ````
 --------------------------------
-**code 3** - Combanation of codes provided in __Part 1__ and __Part 2__. Used to stop the motors when the ultrasonic sensor detects a distance of 10cm or less.
+## **code 3** - Combanation of codes provided in __Part 1__ and __Part 2__. Used to stop the motors when the ultrasonic sensor detects a distance of 10cm or less.
 
 ````cpp
 
@@ -410,10 +410,12 @@ void leftMotor(int motorSpeed) //function for driving the left motor
 
 2. Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
 
-We were able to reliably get a change in the sensing systems data in a movement of 2.5 millimeters
+We were able to reliably get a change in the sensing systems data in a movement of 2.5 millimeters.
+
 ## Discussion Questions
 
 1. What is the minimum speed number for the motors to move forward? 
+
 When testing the motors to find the minimum speed, we were able to get the motor to move at a speed value of 12. 
 
 # Conclusion
