@@ -145,51 +145,61 @@ void loop()
     {
       botDirection = Serial.readStringUntil(' ');       //read the characters in the command until you reach the first space
       distance = Serial.readStringUntil(' ');           //read the characters in the command until you reach the second space
-
-      //print the command that was just received in the serial monitor
+{                                                    
+    if (Serial.available() > 0) //if the user has sent a command to the RedBoard
+    {
+      botDirection = Serial.readStringUntil(' '); //read the characters in the command until you reach the first space
+      speed = Serial.readStringUntil(' '); //read the characters in the command until you reach the second space
+      Serial.print(speed); //send input data to arduino for speed
       Serial.print(botDirection); //send input data to arduino for direction
-      Serial.print(" "); //send output data from arduino to computer to display direction and speed
-      Serial.println(distance.toInt()); //print user input value in serial monitor
-
+      Serial.println(" "); //send output data from arduino to computer to display direction and speed
+      
+      if (speed == "low"){ //if speed input is "low" set x value to 50
+        x = 50;
+        Serial.println(x); //print value of speed
+        Serial.println(speed);
+     } else if (speed == "med"){ //if speed input is "med" set x value to 150
+         x = 150;
+         Serial.println(x); //print value of speed
+        Serial.println(speed);
+     } else if (speed == "high"){ //if speed input is "high" set x value to 213
+        x = 213;
+        Serial.println(x); //print value of speed
+        Serial.println(speed);
+      }
+      
       if (botDirection == "f")  //if the entered direction is forward
       {
-        rightMotor(200);        //drive the right wheel forward
-        leftMotor(200);         //drive the left wheel forward
-        delay(driveTime * distance.toInt());   //drive the motors long enough travel the entered distance
-        rightMotor(0);           //turn the right motor off
-        leftMotor(0);           //turn the left motor off
+        rightMotor(x);   //drive the right wheel forward
+        leftMotor(x);    //drive the left wheel forward    
       }
-      else if (botDirection == "b")     //if the entered direction is backward
+      else if (botDirection == "b")  //if the entered direction is backward
       {
-        rightMotor(-200);         //drive the right wheel forward
-        leftMotor(-200);         //drive the left wheel forward
-        delay(driveTime * distance.toInt());   //drive the motors long enough travel the entered distance
-        rightMotor(0);            //turn the right motor off
-        leftMotor(0);             //turn the left motor off
+        rightMotor(-x);   //drive the right wheel forward
+        leftMotor(-x);    //drive the left wheel forward     
       }
-      else if (botDirection == "r")    //if the entered direction is right
+      else if (botDirection == "r")  //if the entered direction is right
       {
-        rightMotor(-200);             //drive the right wheel forward
-        leftMotor(255);              //drive the left wheel forward
-        delay(turnTime * distance.toInt());   //drive the motors long enough turn the entered distance
-        rightMotor(0);             //turn the right motor off
-        leftMotor(0);             //turn the left motor off
+        rightMotor(-x); //drive the right wheel forward
+        leftMotor(x);   //drive the left wheel forward       
       }
-      else if (botDirection == "l")     //if the entered direction is left
+      else if (botDirection == "l") //if the entered direction is left
       {
-        rightMotor(255);         //drive the right wheel forward
-        leftMotor(-200);        //drive the left wheel forward
-        delay(turnTime * distance.toInt());  //drive the motors long enough turn the entered distance
-        rightMotor(0);      //turn the right motor off
-        leftMotor(0);    //turn the left motor off
+        rightMotor(x); //drive the right wheel forward
+        leftMotor(-x); //drive the left wheel forward
       }
+      else if (botDirection == "stop") //if user input is stop
+      {
+        rightMotor(0); //turn off motor
+        leftMotor(0); //turn off motor
+      }  
     }
   }
   
   else
   {
-    rightMotor(0);    //turn the right motor off
-    leftMotor(0);     //turn the left motor off
+    rightMotor(0); //turn the right motor off if no user input
+    leftMotor(0); //turn the left motor off if no user input
   }
 }
 /********************************************************************************/
