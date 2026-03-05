@@ -71,7 +71,7 @@ Image 1: Built Circuit Corresponding with Figure 1
 
 Image 2: Built Circuit Corresponding with Figure 2
 
-## **code 1** - Code for the ultrasonic sensor to display a distance. Code comes from the provided link in __Part 1__.
+## **Code 1** - Code for the ultrasonic sensor to display a distance. Code comes from the provided link in __Part 1__.
 ````cpp
 const int trigPin = 11; // Pin that the trig is connected to
 const int echoPin = 12; // Pin that the echo is connected to
@@ -96,7 +96,7 @@ void loop() { //print out distance from ultrasonic sensor
 }
 ````
 
-## **code 2** - Code to control the motor speed. Modified from the provided link in __Part 2__ to test the motors' wiring.
+## **Code 2** - Code to control the motor speed. Modified from the provided link in __Part 2__ to test the motors' wiring.
 
 ````cpp
 
@@ -235,7 +235,7 @@ void leftMotor(int motorSpeed) //function for driving the left motor
 }
 ````
 --------------------------------
-## **code 3** - Combanation of codes provided in __Part 1__ and __Part 2__. Used to stop the motors when the ultrasonic sensor detects a distance of 10cm or less.
+## **Code 3** - Combanation of codes provided in __Part 1__ and __Part 2__. Used to stop the motors when the ultrasonic sensor detects a distance of 10cm or less.
 
 ````cpp
 
