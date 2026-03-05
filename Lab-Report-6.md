@@ -403,6 +403,11 @@ void leftMotor(int motorSpeed) //function for driving the left motor
 
 -------------------------------------------------
 # Discussion
+## Asked Questions
+1. What is the resolution of this sensing system?
+100 micrometers
+2. Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
+We were able to reliably get a change in the sensing systems data in a movement of 2.5 millimeters
 ## Discussion Questions
 1. What is the minimum speed number for the motors to move forward? 
 When testing the motors to find the minimum speed, we were able to get the motor to move at a speed value of 12. 
