@@ -38,7 +38,13 @@ b. How precise is it?
 >* Move the object in front of the sensor by a millimeter at a time to test this.
 
 ## Part 2 - Move it
-1. 
+1. Move the HC-SR04 connections on the RedBoard to pins 7 and 6. 
+2. Connect the RedBoard, the Motor Driver, and the Motors as shown in Figure 2.
+>* Note that there is a switch in the figure. The switch will not be included in the circuit.
+>* Also, the motors are pictured in the same location as the
+<img width="817" height="624" alt="image" src="https://github.com/user-attachments/assets/fbcd500c-edb0-4b0d-a6fc-2cea28de30f0" />
+
+> Figure 2: Motor Driver and Motors circuit layout
 
 # Results
 
