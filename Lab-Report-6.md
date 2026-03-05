@@ -3,9 +3,42 @@
 * Cole Crumbaker
 Date Submitted: March 9th, 2026
 
+# Introduction
+This lab will introduce the concept of robots that can detect obstacles and respond to them. In this lab, we will learn how to use an ultrasonic sensor to measure distance, use a motor driver to control two seperate motors, and combine sensing and motion to create a collision avoidance robot.
+## Task
+* Become familiar with using an ultrasonic sensor.
+* Understand the use of the Motor Driver.
+* Program an algorithm to control two motors.
+* Develop a program to prevent your robot from colliding with an object.
+## Material
+* SparkFun Inventor's Kit
+>* RedBoard
+>* Ultrasonic sensor (HC-SR04)
+>* Two Motors
+>* Motor Driver
 
+# Methods
 
+## Equipment
+* A computer running Arduino IDE
 
+## Part 1 - Learn to Listen
+1. Connect the HC-SR04 as shown in Figure 1.
+<img width="411" height="176" alt="image" src="https://github.com/user-attachments/assets/0ef69fe0-46f7-4109-b272-5fb68ba11c64" />
+
+> Figure 1: Ultrasonic Sensor to the RedBoard
+
+2. Connect the RedBoard to a computer running Arduino IDE.
+3. Using the following provided algorithm, read the distance from the sensor using the __Serial Monitor__ feature on Arduino IDE
+* Code and instructions: https://projecthub.arduino.cc/Isaac100/getting-started-with-the-hc-sr04-ultrasonic-sensor-7cabe1
+* Understand that the values being sent from the RedBoard to the Computeris a form of serial communications.
+4. Measure the distance the sensor is reading to test your algorithm.
+a. What is the resolution of this sensing system?
+b. How precise is it?
+>* Move the object in front of the sensor by a millimeter at a time to test this.
+
+## Part 2 - Move it
+1. 
 
 # Results
 
@@ -340,3 +373,6 @@ void leftMotor(int motorSpeed) //function for driving the left motor
 ````
 
 -------------------------------------------------
+# Discussion
+## Discussion Questions
+1. 
