@@ -2,10 +2,10 @@
 * Trevor Fryman
 * Cole Crumbaker
 
-Date Submitted: March 9th, 2026
+Date Submitted: March 5th, 2026
 
 # Introduction
-This lab will introduce the concept of robots that can detect obstacles and respond to them. In this lab, we will learn how to use an ultrasonic sensor to measure distance, use a motor driver to control two seperate motors, and combine sensing and motion to create a collision avoidance robot.
+This lab will introduce the concept of robots that can detect obstacles and respond to them. In this lab, we will learn how to use an ultrasonic sensor to measure distance, use a motor driver to control two seperate motors, and combine sensing and motion to create a collision avoidance robot. With the guidance code and our own generated script, we were able to accomplish this. 
 ## Task
 * Become familiar with using an ultrasonic sensor.
 * Understand the use of the Motor Driver.
@@ -407,10 +407,12 @@ void leftMotor(int motorSpeed) //function for driving the left motor
 1. What is the resolution of this sensing system?
 
 100 micrometers
+
 2. Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
 
 We were able to reliably get a change in the sensing systems data in a movement of 2.5 millimeters
 ## Discussion Questions
+
 1. What is the minimum speed number for the motors to move forward? 
 When testing the motors to find the minimum speed, we were able to get the motor to move at a speed value of 12. 
 
