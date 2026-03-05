@@ -30,7 +30,7 @@ This lab will introduce the concept of robots that can detect obstacles and resp
 > Figure 1: Ultrasonic Sensor to the RedBoard
 
 2. Connect the RedBoard to a computer running Arduino IDE.
-3. Using the following provided algorithm, read the distance from the sensor using the __Serial Monitor__ feature on Arduino IDE
+3. Using the provided code, read the distance from the sensor using the __Serial Monitor__ feature on Arduino IDE
 * Code and instructions: https://projecthub.arduino.cc/Isaac100/getting-started-with-the-hc-sr04-ultrasonic-sensor-7cabe1
 * Understand that the values being sent from the RedBoard to the Computeris a form of serial communications.
 4. Measure the distance the sensor is reading to test your algorithm.
@@ -42,10 +42,21 @@ b. How precise is it?
 1. Move the HC-SR04 connections on the RedBoard to pins 7 and 6. 
 2. Connect the RedBoard, the Motor Driver, and the Motors as shown in Figure 2.
 >* Note that there is a switch in the figure. The switch will not be included in the circuit.
->* Also, the motors are pictured in the same location as the
+>* Also, the motors are pictured in the same location as the the ultrasonic sensor from part one. The motor driver and motors' location on the bread board is not important. But the wiring is. 
+>* Make sure all the connections on the RedBoard are in the correct pins.
 <img width="817" height="624" alt="image" src="https://github.com/user-attachments/assets/fbcd500c-edb0-4b0d-a6fc-2cea28de30f0" />
 
 > Figure 2: Motor Driver and Motors circuit layout
+
+3. Using the provided code to test the wiring of the motors to make sure they are connected correctly.
+* Code: https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot
+4. Using the code from __step 3__, modify it so that commands can be sent from your computer to the RedBoard via serial port.
+* Move the motors at three different speeds (slow, medium, fast).
+* **Question:** What is the minimum speed number for the motors to move forward?
+5. Test the program you have mdified. 
+>* Your robot should be able to turn right, left and go backwards at any speed.
+
+
 
 # Results
 
