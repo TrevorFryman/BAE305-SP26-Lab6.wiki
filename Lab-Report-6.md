@@ -1,6 +1,7 @@
 # Laboratory Report 6 - Moving with Purpose: Sensing and Mobility
 * Trevor Fryman
 * Cole Crumbaker
+
 Date Submitted: March 9th, 2026
 
 # Introduction
