@@ -52,12 +52,12 @@ b. How precise is it?
 
 <img width="450" height="600" alt="image" src="https://github.com/user-attachments/assets/401841d2-e967-41a8-a3ad-d51ffe027fe4" />
 
-Image 1: Built Circuit Corresponding with figure 1
+Image 1: Built Circuit Corresponding with Figure 1
 
 
 <img width="450" height="600" alt="image" src="https://github.com/user-attachments/assets/3144ce0b-bdfa-47e5-a5a0-ee7f1a49f76c" />
 
-Image 2: Built Circuit Corresponding with figure 2
+Image 2: Built Circuit Corresponding with Figure 2
 
 **code 1**
 ````cpp
