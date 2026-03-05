@@ -394,3 +394,6 @@ void leftMotor(int motorSpeed) //function for driving the left motor
 ## Discussion Questions
 1. What is the minimum speed number for the motors to move forward? 
 When testing the motors to find the minimum speed, we were able to get the motor to move at a speed value of 12. 
+
+# Conclusion
+In this lab, we explored the function of the ultrasonic sensor and its application to a moving system. With connecting the ultrasonic sensor to our circuit, we were able to get an input to sense distance, which we were then able to use to turn the motors off when a certain predetermined threshold is reached. We also were able to experiment with both speed and direction inputs to control the motors. Getting more familiar with the way that the code works was an important part of this lab. One thing we struggled with is getting the values to correctly save ass the right type. Utilizing the different input commands and data outputs was very helpful in completing the labs steps. 
