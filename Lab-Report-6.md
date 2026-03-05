@@ -50,12 +50,13 @@ b. How precise is it?
 
 3. Using the provided code to test the wiring of the motors to make sure they are connected correctly.
 * Code: https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot
-4. Using the code from __step 3__, modify it so that commands can be sent from your computer to the RedBoard via serial port.
+4. Using the code from __step 3__, modify it so that commands can be sent from your computer to the RedBoard via the serial port.
 * Move the motors at three different speeds (slow, medium, fast).
 * **Question:** What is the minimum speed number for the motors to move forward?
-5. Test the program you have mdified. 
->* Your robot should be able to turn right, left and go backwards at any speed.
-
+5. Test the program you have modified. 
+>* Your robot should be able to turn right, left, and go backwards at any speed.
+6. Combine your sensor code with the motor control and modify it so that when the distance is less than 10cm, the motors stop.
+>* Demonstrate your code to the instructor.
 
 
 # Results
